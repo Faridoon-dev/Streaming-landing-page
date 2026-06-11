@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nano Banana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="item hi1">
+            <img src="icons/logo.png" >
+            <p>Nano Banana AI</p>
+        </div>
+        <div class="item hi2">
+            <a href="#">Create</a>
+            <a href="#">My Creations</a>
+            <a href="#">Pricing</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="item hi3">
+            <button onclick="hbt1()" class="hbtn1">▯▯ EN</button>
+            <div class="hi3d">
+                <a href="#">English</a>
+                <a href="#">Espanol</a>
+                <a href="#">Deutsch</a>
+                <a href="#">Francais</a>
+                <a href="#">Portugues</a>
+            </div>
+            <button class="hbtn2"> qq qq</button>
+        </div>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+        <div class="btn">
+            <p class="p1">New</p>
+            <p class="p2">Nano Banana AI!</p>
+        </div>
+        <h1>Nano Banana AI Image Editor</h1>
+        <p>Nano Banana is a revolutionary AI image editing tool that 
+            allows you to edit your 
+            images into anything you <br> want with just one sentence.</p>
+    </div>
+
+    <!-- section 1 -->
+     <div class="section1">
+        <div class="l">
+            <div class="s1left">
+                <div class="s1lbtn">
+                    <button onclick="change()" class="s1lbtn1"><img src="icons/icons8-image-25.png" width="25px"> Image Edit</button>
+                    <button onclick="change1()" class="s1lbtn2"><img src="icons/icons8-t-50.png" width="25px"> Text to Image</button>
+                </div>
+                <div class="leftupload">
+                    <h3>Image Upload</h3>
+                    <p class="p0">Upload images to edit (up to 5 images).</p>
+                    <a href="#">
+                        <img src="icons/icons8-upload-24.png" width="30px"> 
+                        <p class="p1">Upload Images</p> 
+                        <p>Upload up to 5 images (JPEG, PNG OR WEBP, max 10MB each)</p>
+                    </a>
+                </div>
+                <div class="prompt">
+                    <h3>Prompt</h3>
+                    <p>Describe what you want to change in the image</p>
+                    <textarea name="hi" id="" placeholder="Example: Change the background to a blue sky."></textarea>
+                    <p class="pl">0/5000</p>
+                </div>
+            </div>
+        </div>
+
+        <!--  -->
+        <div class="r">
+            <div class="s1right">
+                <h3>Examples</h3>
+                <button onclick="left()" class="btn1"><img src="icons/icons8-back-26.png" alt=""></button>
+                <button onclick="right()" class="btn2"><img src="icons/icons8-chevron-right-50.png" alt=""></button>
+                <div id="text1" class="tex">
+                    <p>"Transform this photo into a character figurine. Place a box
+                        with the character's image behind it, and next to it is a 
+                        computer displaying the Blender modeling process. Add a  
+                        circular plastic base in front of the box, with the character 
+                        figurne standing on it. If possible, set the scene indoors."</p>
+                </div>
+                <div id="img1" class="imgaes">
+                    <div class="before">
+                        <p>Before</p>
+                        <img src="images/1b.png" alt="">
+                    </div>
+                    <div class="after">
+                        <p>After</p>
+                        <img src="images/1a.png" alt="">
+                    </div>
+                </div>
+
+
+                <!-- two -->
+                <div id="text2" class="tex1">
+                    <p>"Let the balloon explode."</p>
+                </div>
+                <div id="img2" class="images1">
+                    <div class="il">
+                        <p>Before</p>
+                        <img src="images/3b.jpeg" alt="">
+                    </div>
+                    <div class="ir">
+                        <p>After</p>
+                        <img src="images/3a.jpeg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+     </div>
+
+    <!-- title -->
+     <div class="title">
+        <h2>Community Creations By Nano Banana</h2>
+        <p>Listen to what others area creating wiht Nano Banana</p>
+     </div>
+
+    <!-- section 2 -->
+
+    <div class="section2">
+
+        <div class="item 0">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/1a.png" alt="">
+                        <a href="">
+                            <p>this is</p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll">
+                <img src="images/3a.jpeg" alt="">
+                <img src="images/3a.jpeg" alt="">
+                <img src="images/3a.jpeg" alt="">
+                <img src="images/3a.jpeg" alt="">
+            </div>
+        </div>
+
+        <div class="item 1">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/3a.jpeg" alt="">
+                        <a href="#">
+                            <p>this is <img src="icons/icons8-instagram-check-mark-50.png"></p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>
+                <div class="scroll">
+                    <img src="images/3b.jpeg" alt="">
+                    <img src="images/3b.jpeg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="item 2">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/image_normal.jpg" alt="">
+                        <a href="#">
+                            <p>this is <img  src="icons/icons8-instagram-check-mark-50.png" alt=""></p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>
+                <div class="scroll">
+                    <img class="g" src="images/GybwidjasAEnhqe.jpeg" alt="">
+                    <img class="g" src="images/GybwiaUaQAAl0CS.jpeg" alt="">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="item 3">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/755jOLHW_normal2.jpg" alt="">
+                        <a href="">
+                            <p>this is</p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll sc">
+                <img src="images/1.jpg" alt="">
+            </div> 
+        </div>
+
+        <div class="item 4">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/yPXL0vEz_normal3.jpg" alt="">
+                        <a href="">
+                            <p>this is <img src="icons/icons8-instagram-check-mark-50.png" alt=""></p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll ">
+                <img src="images/images (1).jpg" alt="">
+                <img src="images/images (2).jpg" alt="">
+                <img src="images/images (3).jpg" alt="">
+                <img src="images/images.jpg" alt="">
+            </div> 
+        </div>
+
+        <div class="item 5">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/yPXL0vEz_normal3.jpg" alt="">
+                        <a href="">
+                            <p>this is <img src="icons/icons8-instagram-check-mark-50.png" alt=""></p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll ">
+                <img src="images/images (4).jpg" alt="">
+                <img src="images/images (5).jpg" alt="">
+                <img src="images/images (6).jpg" alt="">
+                <img src="images/images (7).jpg" alt="">
+            </div> 
+        </div>
+
+        <div class="item 6">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/IXiPRZRf_normal3.jpg" alt="">
+                        <a href="">
+                            <p>this is</p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll">
+                <img src="images/images (1).jpg" alt="">
+                <img src="images/images (4).jpg" alt="">
+            </div>
+        </div>
+
+        <div class="item 7">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/WM1NtVXM_normal5.jpg" alt="">
+                        <a href="">
+                            <p>this is</p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>   
+            </div>
+            <div class="scroll sc">
+                <img src="images/Gyrnm01XsAMtiD7.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="item 8">
+            <div class="head">
+                <div class="ht">
+                    <div class="htl">
+                        <img src="images/image_normal.jpg" alt="">
+                        <a href="#">
+                            <p>this is <img  src="icons/icons8-instagram-check-mark-50.png" alt=""></p>
+                            <p>@ilaakjf88</p>
+                        </a>
+                    </div>
+                    <img id="ht" src="icons/icons8-twitter-bird-48.png" alt="">
+                </div>
+                <div class="hb">
+                    <p>this a paragraph</p>
+                </div>
+                <div class="scroll">
+                    <img class="g" src="images/GybwidjasAEnhqe.jpeg" alt="">
+                    <img class="g" src="images/GybwiaUaQAAl0CS.jpeg" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- title -->
+    <div class="title">
+        <h2>What Makes Nano Banana Different?</h2>
+        <p>revolutionary AI-powered image editing that understands you</p>
+    </div>
+
+    <!-- section 3 -->
+    
+    <div class="section3">
+        <div class="s3l">
+            <h2>PerFect Consistensy</h2>
+            <p>Edit your photos while keeping people, objects, and details exactly the <br> same. Only what you want to change gets changed.</p>
+        </div>
+        <div class="s3r">
+            <img src="images/1.jpg" alt="">
+            <img src="images/2.jpg" alt="">
+            <img src="images/3.jpg" alt="">
+            <img src="images/4.jpg" alt="">
+        </div>
+    </div>
+
+    <!-- section 4 -->
+
+    <div class="section4">
+        <img src="images/11.png" alt="">
+
+        <div class="txt">
+            <h2>Natural Language Editing</h2>
+            <p>Just describe what you want in plain words. No complex tools or <br>
+             menus - simply tell Nano Banana what you'd like to see.</p>
+        </div>
+    </div>
+
+    <!-- section 5 -->
+    
+    <div class="section5 section4">
+        <div class="txt 5">
+            <h2>Multi-Image Magic</h2>
+            <p>Upload two photos and combine their best features. Create unique <br>
+            results that blend elements from multiple images seamlessly.
+            </p>
+        </div>
+
+        <div class="img">
+            <div class="l">
+                <img src="images/1.jpg" alt="">
+                <img src="images/3.jpg" alt="">
+            </div>
+            <div class="r">
+                <img src="images/2.jpg" alt="">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- section 6 -->
+
+    <div class="section6 section4">
+        <img src="images/12.png" alt="">
+
+        <div class="txt">
+            <h2>Lightning Fast Results</h2>
+            <p>Get professional edits in under a minute. No waiting, no queues - just <br> 
+            instant creative transformation.</p>
+        </div>
+
+    </div>
+
+    <!-- title -->
+    <div class="title">
+        <h2>What Can You Do with Nano Banana?</h2>
+        <p>Endless possibilities for your creative vision</p>
+    </div>
+
+    <!-- section 7 -->
+
+    <div class="section7">
+        <div class="item">
+            <div class="img">
+                <img src="icons/icons8-shopping-bag-64.png" alt="">
+            </div>
+            <h3>Professional Product Photos</h3>
+            <p>Transform your product shots instantly. Change <br>
+            background, add logos, modify colors, or <br>
+            update any element. Perfect for e-commerce, <br>
+            marketing materials, and social media content.
+            </p>
+        </div>
+        <div class="item">
+            <div class="img">
+                <img src="icons/icons8-sparkles-50.png" alt="">
+            </div>
+            <h3>Creative Magic</h3>
+            <p>Turn ordinary photos into extraordinary art. <br>
+                Add fantasy elements, swap objects, create <br>
+                surreal scenes, change styles to anime or oil <br>
+                painting - anything you can imagine with simple <br>
+                 text. 
+            </p>
+        </div>
+        <div class="item">
+            <div class="img">
+                <img src="icons/icons8-camera-48.png" alt="">
+            </div>
+            <h3>Perfect Portraits</h3>
+            <p>Enhance your selfies and portraits effortlessly. <br>
+                Change backgrounds, adjust lighting, modify <br>
+                 poses, or apply artistic filters. Get magazine- <br>
+                 quality results from any photo.
+            </p>
+        </div>
+    </div>
+
+    <!-- title -->
+    <div class="title t8">
+        <h2>How to Use Nano Banana?</h2>
+        <p>Transform you photos in 3 simple steps - no experience needed!</p>
+    </div>
+
+    <!-- section 8 -->
+
+    <div class="section8">
+        <div class="items">
+            <div class="item">
+                <div class="num">
+                    <h1>1</h1>
+                </div>
+                <h3>Upload Your Image</h3>
+                <p>Drop any phto you want to edit. JPEG, PNG, or <br>
+                    any common format works perfectly. You can <br>
+                    even upload multiple images to combine.
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="num">
+                    <h1>2</h1>
+                </div>
+                <h3>Describe Your Vision</h3>
+                <p>Type what you want to change in plain <br>
+                    language. Set your preferred aspect ratio and <br>
+                     adjust any advanced settings if needed
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="num">
+                    <h1>3</h1>
+                </div>
+                <h3>Download & Share</h3>
+                <p>Click 'Generate' and wait less than a minute. <br>
+                    Your professionally edited image is ready to <br>
+                    download and use anywhere!
+                </p>
+            </div>
+        </div>
+        <div class="btn8">
+            <img src="icons/icons8-star-64.png" alt="">
+            <p></p>
+        </div>
+    </div>
+
+     
+    <!-- title -->
+    <div class="title t8">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about Nano Banana</p>
+    </div>
+
+    <!-- section 9 -->
+
+    <div class="section9">
+
+        <div class="item">
+            <div onclick="change90()" class="title9">
+                <p>What is Nano Banana?</p>
+                <img id="img9" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img19" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p9" class="p9">Nano Banana is an AI-powered image editor that lets you
+                 transform photos using simple text <br>
+                 descriptions. Just tell it what you want to change, and it
+                 keeps everything else perfectly <br>
+                  intact.</p>
+        </div>
+
+        <div class="item">
+            <div onclick="change91()" class="title9">
+                <p>Do I need design skills to use Nano Banana?</p>
+                <img id="img91" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img191" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p91" class="p9" >Not at all! If you can type what you want, you can use Nano Banana. 
+                No technical knowledge, design experience, or software skills needed.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change92()" class="title9">
+                <p>How accurate are the edits?</p>
+                <img id="img92" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img192" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p92" class="p9" >Nano Banana uses advanced AI to maintain incredible 
+                consistency. People, objects, and details you don't want to 
+                change stay exactly the same while only your requested edits are applied.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change93()" class="title9">
+                <p>What file formats does it support?</p>
+                <img id="img93" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img193" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p93" class="p9" >Nano Banana works with all common image formats including JPEG, 
+                PNG, WebP, and more. You can upload photos from your phone, camera, or computer.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change94()" class="title9">
+                <p>Can I use the edited images commercially?</p>
+                <img id="img94" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img194" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p94" class="p9" >Yes! All images edited with Nano Banana are 
+                yours to use however you want - for 
+                personal projects, social media, business, or commercial purposes.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change95()" class="title9">
+                <p>How long does it take to edit a photo?</p>
+                <img id="img95" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img195" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p95" class="p9" >Most edits are completed in under 60 seconds. Complex transformations might
+                 take a few seconds more, but you'll never wait long for results.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change96()" class="title9">
+                <p>Can I edit multiple photos at once?</p>
+                <img id="img96" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img196" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p96" class="p9" >Yes! You can upload two images and combine their best features, or batch process 
+                multiple photos with the same editing instructions.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change97()" class="title9">
+                <p>What languages does Nano Banana understand?</p>
+                <img id="img97" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img197" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p97" class="p9" >Nano Banana understands instructions in any language. Describe what you want 
+                in English, Spanish, Chinese, or any language you're comfortable with.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change98()" class="title9">
+                <p>Is there a limit to how many edits I can make?</p>
+                <img id="img98" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img198" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p98" class="p9" >Free users get a generous number of daily edits.
+                 For unlimited creative freedom, check out our premium plans with no restrictions.
+            </p>
+        </div>
+
+        <div class="item">
+            <div onclick="change99()" class="title9">
+                <p>Is my data safe?</p>
+                <img id="img99" src="icons/icons8-arrow-down-50.png" alt="">
+                <img id="img199" src="icons/icons8-arrow-up-50.png" style="display: none;">
+            </div>
+            <p id="p99" class="p9" >Absolutely. Your photos are processed securely and never shared. 
+                We use enterprise-grade encryption and delete processed images after download.
+            </p>
+        </div>
+
+        <p class="plast">Didn't find the answer you are looking for? Contact our support: <a href="#">support@nanobananaai.ai</a></p>
+    </div>
+
+
+    <!-- section 10 -->
+
+    <div class="section10 section8">
+        <h1>Ready to Transform Your Photos?</h1>
+        <p>Join thousands of creators using Nano Banana to 
+            edit Images with just words. No signup required, no 
+            credit <br> card needed. Start creating amazing edits in seconds.
+        </p>
+        <div class="btn8">
+            <img src="icons/icons8-star-64.png" alt="">
+            <p></p>
+        </div>
+    </div>
+
+
+    <!-- footer -->
+
+    <div class="footer">
+        <div class="ftop">
+            <div class="fitem f1">
+                <div class="itit">
+                    <img src="icons/logo1.png" alt="">
+                    <h2>Nano Banana Ai</h2>
+                </div>
+                <a href="#">support@nanobananaai.ai</a>
+            </div>
+            <div class="fitem f2">
+                <h2>Legal</h2>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Refund Policy</a>
+            </div>
+            <div class="fitem f2">
+                <h2>Support</h2>
+                <a href="#">FAQ</a>
+                <a href="#">Contact Us</a>
+                <a href="#">support@nanobananaai.ai</a>
+            </div>
+        </div>
+        <div class="fcenter">
+            <button>▯▯ English</button>
+            <button>▯▯ Espanol</button>
+            <button>▯▯ Deutsch</button>
+            <button>▯▯ Fransais</button>
+            <button>▯▯ Portugues</button>
+            <button>▯▯ Tieng Viet</button>
+            <button>▯▯ English</button>
+            <button>▯▯ English</button>
+        </div>
+        <div class="fbtn">
+            <p>@2025 Nano Banana All rights reserved</p>
+            <p class="pr">Powered by Advanced AI Technology</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
